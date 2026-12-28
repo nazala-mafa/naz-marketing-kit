@@ -25,7 +25,7 @@ Hypothetical, not researched. Confirm with real people.
 
 | # | Title | Reader's decision | What you must test or provide |
 | --- | --- | --- | --- |
-| 1 | Model Besar atau Kecil? Cara Memilih untuk Tugas Sempit | Which model size | 20 examples on two models ([keypoints](keypoints-small-language-model.md)) |
+| 1 | Model Besar atau Kecil? Cara Memilih untuk Tugas Sempit | Which model size | 20 examples on two models ([keypoints](../../../docs/marketing/artikel/keypoints-small-language-model.md)) |
 | 2 | Kapan Pakai Kode Biasa, Bukan AI | Whether to use AI at all | One rule-based task solved both ways |
 | 3 | Berapa Biaya Fitur AI Sebelum Dibangun | Whether it is affordable | A cost calculation from real token counts |
 | 4 | API atau Model Sendiri | Where to run it | Setup effort and monthly cost of both |

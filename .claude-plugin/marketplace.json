@@ -1,0 +1,14 @@
+{
+  "name": "naz-marketing",
+  "description": "Plugin marketing untuk naz-lead.",
+  "owner": {
+    "name": "Naz (mafadev)"
+  },
+  "plugins": [
+    {
+      "name": "naz-marketing-kit",
+      "source": "./",
+      "description": "Skill marketing: merumuskan, menulis, dan menilai artikel."
+    }
+  ]
+}
