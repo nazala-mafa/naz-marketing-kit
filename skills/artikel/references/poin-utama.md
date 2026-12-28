@@ -1,6 +1,6 @@
 # Strategy for Good Article Keypoints
 
-Keypoints are the decisions of an article: who it is for, what it claims and what proves it. If they are weak, good writing will not save the draft. Quality standard: [good-article.md](good-article.md).
+Keypoints are the decisions of an article: who it is for, what it claims and what proves it. If they are weak, good writing will not save the draft. Quality standard: [mutu.md](mutu.md).
 
 ## Steps
 
